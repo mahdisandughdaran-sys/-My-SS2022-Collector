@@ -3,7 +3,7 @@
     {
       "type": "shadowsocks",
       "tag": "德国+阿里云",
-      "server": "47.254.149.216",
+      "server": "47.254.149.88",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
@@ -15,11 +15,11 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "德国+阿里云",
-      "server": "47.254.143.169",
+      "tag": "爱尔兰+V2CROSS.COM",
+      "server": "89.127.4.161",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=",
+      "password": "hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=",
       "multiplex": {
         "enabled": true,
         "protocol": "smux",

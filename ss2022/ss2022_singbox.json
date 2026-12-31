@@ -2,11 +2,11 @@
   "outbounds": [
     {
       "type": "shadowsocks",
-      "tag": "香港+阿里云",
-      "server": "47.87.181.176",
+      "tag": "爱尔兰+都柏林Amazon数据中心",
+      "server": "34.245.193.127",
       "server_port": 443,
       "method": "2022-blake3-chacha20-poly1305",
-      "password": "qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=",
+      "password": "crQ/u2yhYOftKw1W41dny4lMF2Zhsb31kBK3OgaNCd8=",
       "multiplex": {
         "enabled": true,
         "protocol": "smux",
